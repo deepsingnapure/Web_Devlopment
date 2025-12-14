@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        :root{
+            --primary-colour: brown;
+            --custom-width: 330x;
+        }
+        .container{
+            background-color: antiquewhite;
+            height: 650px;
+            border: 2px solid black;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .box{
+            background-color: beige;
+            height: 330px;
+            width: 330px;
+            margin: 2px;
+            padding: 2px;
+            border: 1px solid var(--primary-colour);
+            /* box-shadow: -70px 60px black; */
+            /* box-shadow: 10px 15px 20px brown; */
+            /* box-shadow: 30px 30px 20px 110px brown; */
+            box-shadow:inset 10px 10px brown ;
+        }
+        img{
+            padding: 10px;
+            width: 200px;
+            height: 150px;
+        }
+        #head1{
+            /* text-shadow:2px 2px 2px aqua; */
+            /* text-shadow: yellow 20px 20px 1px; */
+            /* text-shadow: 12px 13px; */
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box">
+            
+            <img src="logo.webp">
+            <h1 id="head1">Welcome to PRMITR</h1>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Vitae, quibusdam molestiae! Voluptatibus harum eius fuga nobis corporis, cumque excepturi blanditiis!</p>
+        </div>
+    </div>
+</body>
+</html>
